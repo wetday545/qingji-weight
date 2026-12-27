@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F3F7F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#F4F8F6</color>
+    <color name="primary">#206F5B</color>
+    <color name="primary_dark">#175345</color>
+    <color name="primary_soft">#E3F1EB</color>
+    <color name="primary_soft_pressed">#D2E8DF</color>
+    <color name="text_primary">#17251F</color>
+    <color name="text_secondary">#5F7269</color>
+    <color name="text_hint">#7B8E84</color>
+    <color name="divider">#E6EEEA</color>
+    <color name="card_stroke">#E9F0EC</color>
+    <color name="input_stroke">#E3ECE7</color>
+    <color name="white">#FFFFFF</color>
+    <color name="error">#B33A3A</color>
+    <color name="ic_launcher_background">#206F5B</color>
+</resources>

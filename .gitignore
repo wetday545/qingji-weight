@@ -1,0 +1,15 @@
+.android-sdk/
+.android-avd/
+.android-emulator/
+.emulator-profile/
+.emulator-run.log
+.gcm-login.log
+.publish/
+build/
+signing/
+qa/
+repository2-3.xml
+__pycache__/
+*.apk
+*.idsig
+!dist/qingji-weight-v1.0.0.apk

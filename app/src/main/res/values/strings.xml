@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">轻记体重</string>
+    <string name="tag_daily">每日三测</string>
+    <string name="input_title">今天的体重</string>
+    <string name="input_limit">最多 3 次</string>
+    <string name="input_help">只填测过的行，留空不记录</string>
+    <string name="unit_kg">kg</string>
+    <string name="slot_1">第 1 次</string>
+    <string name="slot_2">第 2 次</string>
+    <string name="slot_3">第 3 次</string>
+    <string name="weight_hint">未测</string>
+    <string name="save_today">保存今天的记录</string>
+
+    <string name="history_title">历史记录</string>
+    <string name="mode_chart">折线图</string>
+    <string name="mode_list">列表</string>
+    <string name="summary_empty">还没有记录</string>
+    <string name="history_summary">共 %1$d 天 · %2$d 次测量</string>
+    <string name="day_average">均 %1$s kg</string>
+    <string name="day_single">1 次测量</string>
+    <string name="value_kg">%1$s kg</string>
+    <string name="value_missing">—</string>
+
+    <string name="chart_title">体重趋势</string>
+    <string name="chart_latest">最新</string>
+    <string name="chart_meta">共 %1$d 次测量 · %2$d 个记录日</string>
+    <string name="chart_range">最低 %1$s kg · 最高 %2$s kg</string>
+    <string name="chart_desc">体重折线图，共 %1$d 次测量，最新 %2$s 千克，最低 %3$s 千克，最高 %4$s 千克</string>
+    <string name="empty_list_title">还没有体重记录</string>
+    <string name="empty_list_subtitle">填好上面的数字，保存第一条吧。</string>
+    <string name="empty_chart_title">还没有趋势可看</string>
+    <string name="empty_chart_subtitle">保存体重后，这里会出现折线图。</string>
+
+    <string name="footer_local">数据仅保存在此设备 · SQLite</string>
+    <string name="toast_saved">已保存今天的 %1$d 次测量</string>
+    <string name="error_weight">请输入 1–500 kg，最多两位小数</string>
+    <string name="error_empty">至少填写一次体重</string>
+    <string name="error_save">保存失败，请重试</string>
+    <string name="a11y_missing">未测量</string>
+    <string name="a11y_value">%1$s 千克</string>
+    <string name="a11y_slot_value">%1$s，%2$s</string>
+</resources>

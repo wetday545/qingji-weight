@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="18dp"
+    android:paddingTop="16dp"
+    android:paddingEnd="18dp"
+    android:paddingBottom="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="6dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:includeFontPadding="false"
+                android:text="@string/app_name"
+                android:textColor="@color/text_primary"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/todayLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:includeFontPadding="false"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:background="@drawable/bg_tag"
+            android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false"
+            android:paddingStart="10dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="6dp"
+            android:text="@string/tag_daily"
+            android:textColor="@color/primary"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/inputCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_card"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif"
+                android:includeFontPadding="false"
+                android:text="@string/input_title"
+                android:textColor="@color/text_primary"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:text="@string/input_limit"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:includeFontPadding="false"
+            android:text="@string/input_help"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:id="@+id/row1"
+            style="@style/WeightInputRow"
+            android:layout_marginTop="14dp">
+
+            <TextView
+                style="@style/WeightInputLabel"
+                android:text="@string/slot_1" />
+
+            <EditText
+                android:id="@+id/input1"
+                style="@style/WeightInputField"
+                android:hint="@string/weight_hint"
+                android:imeOptions="actionNext"
+                android:nextFocusDown="@id/input2"
+                android:nextFocusForward="@id/input2" />
+
+            <TextView
+                style="@style/WeightInputUnit"
+                android:text="@string/unit_kg" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row2"
+            style="@style/WeightInputRow"
+            android:layout_marginTop="10dp">
+
+            <TextView
+                style="@style/WeightInputLabel"
+                android:text="@string/slot_2" />
+
+            <EditText
+                android:id="@+id/input2"
+                style="@style/WeightInputField"
+                android:hint="@string/weight_hint"
+                android:imeOptions="actionNext"
+                android:nextFocusDown="@id/input3"
+                android:nextFocusForward="@id/input3" />
+
+            <TextView
+                style="@style/WeightInputUnit"
+                android:text="@string/unit_kg" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row3"
+            style="@style/WeightInputRow"
+            android:layout_marginTop="10dp">
+
+            <TextView
+                style="@style/WeightInputLabel"
+                android:text="@string/slot_3" />
+
+            <EditText
+                android:id="@+id/input3"
+                style="@style/WeightInputField"
+                android:hint="@string/weight_hint"
+                android:imeOptions="actionDone"
+                android:nextFocusDown="@id/saveButton"
+                android:nextFocusForward="@id/saveButton" />
+
+            <TextView
+                style="@style/WeightInputUnit"
+                android:text="@string/unit_kg" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/saveButton"
+            style="@style/PrimaryButton"
+            android:layout_marginTop="14dp"
+            android:text="@string/save_today" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:layout_marginBottom="10dp"
+        android:gravity="center_vertical"
+        android:minHeight="48dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:includeFontPadding="false"
+                android:text="@string/history_title"
+                android:textColor="@color/text_primary"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/historySummary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:includeFontPadding="false"
+                android:text="@string/summary_empty"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/modeButton"
+            style="@style/ModeButton"
+            android:layout_marginStart="12dp"
+            android:text="@string/mode_chart" />
+    </LinearLayout>
+
+</LinearLayout>
